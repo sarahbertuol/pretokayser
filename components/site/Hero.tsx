@@ -15,7 +15,7 @@ export function Hero() {
           </Reveal>
           <Reveal delay={0.1}>
             <h1 className="font-display mt-4 text-balance text-[2.4rem] leading-[1.05] text-white md:text-5xl lg:text-6xl">
-              Pré-candidato a Deputado Estadual pelo Rio Grande do Sul.
+              Candidato a Deputado Estadual pelo Rio Grande do Sul.
             </h1>
           </Reveal>
           <Reveal delay={0.2}>

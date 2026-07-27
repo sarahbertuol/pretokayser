@@ -11,9 +11,9 @@ import { Doacao } from "@/components/site/Doacao";
 import { Footer } from "@/components/site/Footer";
 
 export const metadata: Metadata = {
-  title: "Preto Kayser — Pré-candidato a Deputado Estadual pelo RS | Partido NOVO",
+  title: "Preto Kayser — Candidato a Deputado Estadual pelo RS | Partido NOVO",
   description:
-    "Comerciante, pai de família e ex-candidato a vereador em Novo Hamburgo. Preto Kayser é pré-candidato a Deputado Estadual pelo Partido NOVO, com uma pauta de menos impostos, mais liberdade e resultado prático para o Rio Grande do Sul.",
+    "Comerciante, pai de família e ex-candidato a vereador em Novo Hamburgo. Preto Kayser é candidato a Deputado Estadual pelo Partido NOVO, com uma pauta de menos impostos, mais liberdade e resultado prático para o Rio Grande do Sul.",
   robots: { index: false, follow: false },
 };
 

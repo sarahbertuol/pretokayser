@@ -20,7 +20,7 @@ export default function LandingPage() {
       <div className="relative z-10 flex flex-1 flex-col items-center justify-center px-6 py-20 text-center">
         <Reveal>
           <Image
-            src="/brand/pretokayser-logo-laranja.png"
+            src="/brand/pretokayser-logo-laranja.webp"
             alt="Preto Kayser"
             width={280}
             height={140}

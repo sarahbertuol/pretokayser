@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --color-orange: #ec671c;
+  --color-orange-light: #fd8846;
+  --color-navy: #1a2644;
+  --color-navy-light: #39435d;
+  --color-ink: #1a1b1f;
+  --color-near-black: #0d0e10;
+  --color-offwhite: #f4f4f4;
+  --color-mist: #e4ebf3;
+  --color-graphite: #333333;
+}
+
+@theme inline {
+  --color-orange: var(--color-orange);
+  --color-orange-light: var(--color-orange-light);
+  --color-navy: var(--color-navy);
+  --color-navy-light: var(--color-navy-light);
+  --color-ink: var(--color-ink);
+  --color-near-black: var(--color-near-black);
+  --color-offwhite: var(--color-offwhite);
+  --color-mist: var(--color-mist);
+  --color-graphite: var(--color-graphite);
+
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-label: var(--font-label);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.hero-gradient {
+  background: linear-gradient(
+    18deg,
+    rgba(253, 136, 70, 0.56),
+    var(--color-orange) 60%
+  );
+}
+
+.text-balance {
+  text-wrap: balance;
+}

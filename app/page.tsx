@@ -63,7 +63,7 @@ export default function LandingPage() {
 
       <footer className="relative z-10 px-6 py-6 text-center">
         <p className="text-xs text-white/70">
-          © 2026 Preto Kayser · Candidatura ao Partido NOVO
+          © 2026 Preto Kayser · Candidato pelo Partido NOVO
         </p>
       </footer>
     </main>
